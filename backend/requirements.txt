@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+PyMuPDF
+camelot-py[cv]
+Pillow
+transformers
+torch
+sentence-transformers
+langchain
+faiss-cpu
+pytesseract
+pdf2image
+numpy
+python-jose
